@@ -29,10 +29,18 @@ jobs:
       - name: Validate playground
         run: node --test app/tests/app.test.cjs
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fill missing share metadata in published copy
+        run: |
+          pip install Pillow
+          python scripts/share_metadata.py --root 'app' --base 'https://nicholaskouns-create.github.io/bi-a7-semimetal-proofs/'
       - name: Prepare public assets
         run: |
           mkdir _site
           cp app/index.html app/style.css app/app.js app/model-data.js _site/
+          if [ -d app/assets/share ]; then mkdir -p _site/assets; cp -r app/assets/share _site/assets/; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
