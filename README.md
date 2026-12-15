@@ -1,3 +1,5 @@
+> **[Lumina-RI · Nonadiabatic pairing and phase coherence](https://nicholaskouns-create.github.io/bi-a7-semimetal-proofs/research/eliashberg/lumina-ri/)** — Momentum-resolved crossed self-energy and pairing Jacobian, 13 computed records including nonconvergence, conditional BKT stiffness · [research package](research/eliashberg/lumina-ri/README.md) · [PDF](research/eliashberg/lumina-ri/monograph.pdf).
+
 > ⚛️ **[E₄₇ Φ₄ LIVE QUANTUM CIRCUIT](https://nicholaskouns-create.github.io/qsvt-phi4/)** · [250D QSP / 500D LCU full interactive diagram](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) · [First-principles formalism and 14-check NumPy certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/qsp_phi4). Cross-repository research link; not an independent validation in this repository.
 
 # bi-a7-semimetal-proofs
