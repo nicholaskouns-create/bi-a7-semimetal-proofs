@@ -3,7 +3,7 @@ name: Deploy Bismuth playground
 on:
   push:
     branches: [main]
-    paths: ['app/**', '.github/workflows/pages.yml']
+    paths: ['app/**', 'research/eliashberg/lumina-ri/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -41,6 +41,11 @@ jobs:
           mkdir _site
           cp app/index.html app/style.css app/app.js app/model-data.js _site/
           if [ -d app/assets/share ]; then mkdir -p _site/assets; cp -r app/assets/share _site/assets/; fi
+          # Publish the existing Lumina-RI research surface at its documented URL.
+          mkdir -p _site/research/eliashberg
+          cp -r research/eliashberg/lumina-ri _site/research/eliashberg/
+          test -f _site/research/eliashberg/lumina-ri/index.html
+          test -f _site/research/eliashberg/lumina-ri/quantum-geometry/index.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
