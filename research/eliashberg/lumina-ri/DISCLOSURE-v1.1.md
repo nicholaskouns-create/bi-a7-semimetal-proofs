@@ -1,7 +1,7 @@
 # Lumina-RI Public Disclosure v1.1 — source record
 Nicholas Shane Kouns, DO · AIMS Research Institute · 14 December 2026
 
-This is a text source record of the supplied corrected disclosure, not the original binary PDF. The full original PDF is retained in the downloadable local research archive.
+This is a text source record of the supplied corrected disclosure, not the original binary PDF. The full original PDF is retained in the downloadable local research archive. The PDF of v1.1 is deposited alongside this record: [Lumina-RI_Public_Disclosure_v1.1.pdf](Lumina-RI_Public_Disclosure_v1.1.pdf).
 
 ## Corrected closure
 Hamiltonian includes electronic energies, exciton bosons, electron–exciton coupling, screened Coulomb repulsion and a Casimir energy proportional to identity. The identity offset leaves the gap equation unchanged. λ_eff=λ_ex+λ_xpt for independent channels; λ_i=2∫α_i²F(ω)/ω dω. Ω=λ_eff/(1+λ_eff), Z=1+λ_eff. Ω_c=47/125 corresponds to λ_eff=47/78; interpreting this rank fraction as a superconducting threshold is a postulate. Ideal Casimir pressure at d=7.4 nm approximately −0.434 MPa, energy/area −1.07 mJ/m².
