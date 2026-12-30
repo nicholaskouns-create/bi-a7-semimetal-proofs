@@ -40,6 +40,7 @@ jobs:
         run: |
           mkdir _site
           cp app/index.html app/style.css app/app.js app/model-data.js _site/
+          cp -r app/app-icon _site/
           if [ -d app/assets/share ]; then mkdir -p _site/assets; cp -r app/assets/share _site/assets/; fi
           # Publish the existing Lumina-RI research surface at its documented URL.
           mkdir -p _site/research/eliashberg
